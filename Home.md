@@ -17,8 +17,8 @@ Or use the [GitHub Cloning Plugin](https://devforum.roblox.com/t/github-cloning-
 
 ## API Reference
 
-- [Server API](API-Reference-Server) - All server-side functions
-- [Client API](API-Reference-Client) - All client-side functions
+- [Server API](API-Server) - All server-side functions
+- [Client API](API-Client) - All client-side functions
 
 ## Documentation
 
